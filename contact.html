@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科技公司 - 聯絡我們</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">首頁</a> 
+            <a href="about.html">關於我們</a> 
+            <a href="contact.html">聯絡我們</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>聯絡我們</h1>
+        
+        <form>
+            <label for="name">姓名：</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">電子郵件：</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="subject">洽詢主題：</label>
+            <select id="subject" name="subject">
+                <option value="service">服務洽詢</option>
+                <option value="cooperation">商業合作</option>
+                <option value="other">其他</option>
+            </select>
+
+            <label for="message">留言：</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            
+            <button type="submit">送出表單</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 科技公司. All rights reserved.</p>
+    </footer>
+</body>
+</html>
